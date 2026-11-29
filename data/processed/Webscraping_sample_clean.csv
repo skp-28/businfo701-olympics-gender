@@ -1,0 +1,270 @@
+sport,sub_section,event,medal,country,gender,is_women_event,is_men_event,is_mixed_event,team_type
+Archery,Medalists,Men's individual,Gold,South Korea,Men's,0,1,0,Country
+Archery,Medalists,Men's individual,Silver,United States,Men's,0,1,0,Country
+Archery,Medalists,Men's individual,Bronze,South Korea,Men's,0,1,0,Country
+Archery,Medalists,Men's team,Gold,South Korea,Men's,0,1,0,Country
+Archery,Medalists,Men's team,Silver,France,Men's,0,1,0,Country
+Archery,Medalists,Men's team,Bronze,Turkey,Men's,0,1,0,Country
+Archery,Medalists,Women's individual,Gold,South Korea,Women's,1,0,0,Country
+Archery,Medalists,Women's individual,Silver,South Korea,Women's,1,0,0,Country
+Archery,Medalists,Women's individual,Bronze,France,Women's,1,0,0,Country
+Archery,Medalists,Women's team,Gold,South Korea,Women's,1,0,0,Country
+Archery,Medalists,Women's team,Silver,China,Women's,1,0,0,Country
+Archery,Medalists,Women's team,Bronze,Mexico,Women's,1,0,0,Country
+Archery,Medalists,Mixed team,Gold,South Korea,Mixed,0,0,1,Country
+Archery,Medalists,Mixed team,Silver,Germany,Mixed,0,0,1,Country
+Archery,Medalists,Mixed team,Bronze,United States,Mixed,0,0,1,Country
+Athletics,Men's events,100 metres,Gold,United States,Men's,0,1,0,Country
+Athletics,Men's events,100 metres,Silver,Jamaica,Men's,0,1,0,Country
+Athletics,Men's events,100 metres,Bronze,United States,Men's,0,1,0,Country
+Athletics,Men's events,200 metres,Gold,Botswana,Men's,0,1,0,Country
+Athletics,Men's events,200 metres,Silver,United States,Men's,0,1,0,Country
+Athletics,Men's events,200 metres,Bronze,United States,Men's,0,1,0,Country
+Athletics,Men's events,400 metres,Gold,United States,Men's,0,1,0,Country
+Athletics,Men's events,400 metres,Silver,Great Britain,Men's,0,1,0,Country
+Athletics,Men's events,400 metres,Bronze,Zambia,Men's,0,1,0,Country
+Athletics,Men's events,800 metres,Gold,Kenya,Men's,0,1,0,Country
+Athletics,Men's events,800 metres,Silver,Canada,Men's,0,1,0,Country
+Athletics,Men's events,800 metres,Bronze,Algeria,Men's,0,1,0,Country
+Athletics,Men's events,1500 metres,Gold,United States,Men's,0,1,0,Country
+Athletics,Men's events,1500 metres,Silver,Great Britain,Men's,0,1,0,Country
+Athletics,Men's events,1500 metres,Bronze,United States,Men's,0,1,0,Country
+Athletics,Men's events,5000 metres,Gold,Norway,Men's,0,1,0,Country
+Athletics,Men's events,5000 metres,Silver,Kenya,Men's,0,1,0,Country
+Athletics,Men's events,5000 metres,Bronze,United States,Men's,0,1,0,Country
+Athletics,Men's events,"10,000 metres",Gold,Uganda,Men's,0,1,0,Country
+Athletics,Men's events,"10,000 metres",Silver,Ethiopia,Men's,0,1,0,Country
+Athletics,Men's events,"10,000 metres",Bronze,United States,Men's,0,1,0,Country
+Athletics,Men's events,110 metres hurdles,Gold,United States,Men's,0,1,0,Country
+Athletics,Men's events,110 metres hurdles,Silver,United States,Men's,0,1,0,Country
+Athletics,Men's events,110 metres hurdles,Bronze,Jamaica,Men's,0,1,0,Country
+Athletics,Men's events,400 metres hurdles,Gold,United States,Men's,0,1,0,Country
+Athletics,Men's events,400 metres hurdles,Silver,Norway,Men's,0,1,0,Country
+Athletics,Men's events,400 metres hurdles,Bronze,Brazil,Men's,0,1,0,Country
+Athletics,Men's events,3000 metres steeplechase,Gold,Morocco,Men's,0,1,0,Country
+Athletics,Men's events,3000 metres steeplechase,Silver,United States,Men's,0,1,0,Country
+Athletics,Men's events,3000 metres steeplechase,Bronze,Kenya,Men's,0,1,0,Country
+Athletics,Men's events,4 × 100 metres relay,Gold,Canada,Men's,0,1,0,Country
+Athletics,Men's events,4 × 100 metres relay,Silver,South Africa,Men's,0,1,0,Country
+Athletics,Men's events,4 × 100 metres relay,Bronze,Great Britain,Men's,0,1,0,Country
+Athletics,Men's events,4 × 400 metres relay,Gold,United States,Men's,0,1,0,Country
+Athletics,Men's events,4 × 400 metres relay,Silver,Botswana,Men's,0,1,0,Country
+Athletics,Men's events,4 × 400 metres relay,Bronze,Great Britain,Men's,0,1,0,Country
+Athletics,Men's events,Marathon,Gold,Ethiopia,Men's,0,1,0,Country
+Athletics,Men's events,Marathon,Silver,Belgium,Men's,0,1,0,Country
+Athletics,Men's events,Marathon,Bronze,Kenya,Men's,0,1,0,Country
+Athletics,Men's events,20 kilometres walk,Gold,Ecuador,Men's,0,1,0,Country
+Athletics,Men's events,20 kilometres walk,Silver,Brazil,Men's,0,1,0,Country
+Athletics,Men's events,20 kilometres walk,Bronze,Spain,Men's,0,1,0,Country
+Athletics,Men's events,High jump,Gold,New Zealand,Men's,0,1,0,Country
+Athletics,Men's events,High jump,Silver,United States,Men's,0,1,0,Country
+Athletics,Men's events,High jump,Bronze,Qatar,Men's,0,1,0,Country
+Athletics,Men's events,Pole vault,Gold,Sweden,Men's,0,1,0,Country
+Athletics,Men's events,Pole vault,Silver,United States,Men's,0,1,0,Country
+Athletics,Men's events,Pole vault,Bronze,Greece,Men's,0,1,0,Country
+Athletics,Men's events,Long jump,Gold,Greece,Men's,0,1,0,Country
+Athletics,Men's events,Long jump,Silver,Jamaica,Men's,0,1,0,Country
+Athletics,Men's events,Long jump,Bronze,Italy,Men's,0,1,0,Country
+Athletics,Men's events,Triple jump,Gold,Spain,Men's,0,1,0,Country
+Athletics,Men's events,Triple jump,Silver,Portugal,Men's,0,1,0,Country
+Athletics,Men's events,Triple jump,Bronze,Italy,Men's,0,1,0,Country
+Athletics,Men's events,Shot put,Gold,United States,Men's,0,1,0,Country
+Athletics,Men's events,Shot put,Silver,United States,Men's,0,1,0,Country
+Athletics,Men's events,Shot put,Bronze,Jamaica,Men's,0,1,0,Country
+Athletics,Men's events,Discus throw,Gold,Jamaica,Men's,0,1,0,Country
+Athletics,Men's events,Discus throw,Silver,Lithuania,Men's,0,1,0,Country
+Athletics,Men's events,Discus throw,Bronze,Australia,Men's,0,1,0,Country
+Athletics,Men's events,Hammer throw,Gold,Canada,Men's,0,1,0,Country
+Athletics,Men's events,Hammer throw,Silver,Hungary,Men's,0,1,0,Country
+Athletics,Men's events,Hammer throw,Bronze,Ukraine,Men's,0,1,0,Country
+Athletics,Men's events,Javelin throw,Gold,Pakistan,Men's,0,1,0,Country
+Athletics,Men's events,Javelin throw,Silver,India,Men's,0,1,0,Country
+Athletics,Men's events,Javelin throw,Bronze,Grenada,Men's,0,1,0,Country
+Athletics,Men's events,Decathlon,Gold,Norway,Men's,0,1,0,Country
+Athletics,Men's events,Decathlon,Silver,Germany,Men's,0,1,0,Country
+Athletics,Men's events,Decathlon,Bronze,Grenada,Men's,0,1,0,Country
+Athletics,Women's events,100 metres,Gold,Saint Lucia,Women's,1,0,0,Country
+Athletics,Women's events,100 metres,Silver,United States,Women's,1,0,0,Country
+Athletics,Women's events,100 metres,Bronze,United States,Women's,1,0,0,Country
+Athletics,Women's events,200 metres,Gold,United States,Women's,1,0,0,Country
+Athletics,Women's events,200 metres,Silver,Saint Lucia,Women's,1,0,0,Country
+Athletics,Women's events,200 metres,Bronze,United States,Women's,1,0,0,Country
+Athletics,Women's events,400 metres,Gold,Dominican Republic,Women's,1,0,0,Country
+Athletics,Women's events,400 metres,Silver,Bahrain,Women's,1,0,0,Country
+Athletics,Women's events,400 metres,Bronze,Poland,Women's,1,0,0,Country
+Athletics,Women's events,800 metres,Gold,Great Britain,Women's,1,0,0,Country
+Athletics,Women's events,800 metres,Silver,Ethiopia,Women's,1,0,0,Country
+Athletics,Women's events,800 metres,Bronze,Kenya,Women's,1,0,0,Country
+Athletics,Women's events,1500 metres,Gold,Kenya,Women's,1,0,0,Country
+Athletics,Women's events,1500 metres,Silver,Australia,Women's,1,0,0,Country
+Athletics,Women's events,1500 metres,Bronze,Great Britain,Women's,1,0,0,Country
+Athletics,Women's events,5000 metres,Gold,Kenya,Women's,1,0,0,Country
+Athletics,Women's events,5000 metres,Silver,Kenya,Women's,1,0,0,Country
+Athletics,Women's events,5000 metres,Bronze,Netherlands,Women's,1,0,0,Country
+Athletics,Women's events,"10,000 metres",Gold,Kenya,Women's,1,0,0,Country
+Athletics,Women's events,"10,000 metres",Silver,Italy,Women's,1,0,0,Country
+Athletics,Women's events,"10,000 metres",Bronze,Netherlands,Women's,1,0,0,Country
+Athletics,Women's events,100 metres hurdles,Gold,United States,Women's,1,0,0,Country
+Athletics,Women's events,100 metres hurdles,Silver,France,Women's,1,0,0,Country
+Athletics,Women's events,100 metres hurdles,Bronze,Puerto Rico,Women's,1,0,0,Country
+Athletics,Women's events,400 metres hurdles,Gold,United States,Women's,1,0,0,Country
+Athletics,Women's events,400 metres hurdles,Silver,United States,Women's,1,0,0,Country
+Athletics,Women's events,400 metres hurdles,Bronze,Netherlands,Women's,1,0,0,Country
+Athletics,Women's events,3000 metres steeplechase,Gold,Bahrain,Women's,1,0,0,Country
+Athletics,Women's events,3000 metres steeplechase,Silver,Uganda,Women's,1,0,0,Country
+Athletics,Women's events,3000 metres steeplechase,Bronze,Kenya,Women's,1,0,0,Country
+Athletics,Women's events,4 × 100 metres relay,Gold,United States,Women's,1,0,0,Country
+Athletics,Women's events,4 × 100 metres relay,Silver,Great Britain,Women's,1,0,0,Country
+Athletics,Women's events,4 × 100 metres relay,Bronze,Germany,Women's,1,0,0,Country
+Athletics,Women's events,4 × 400 metres relay,Gold,United States,Women's,1,0,0,Country
+Athletics,Women's events,4 × 400 metres relay,Silver,Netherlands,Women's,1,0,0,Country
+Athletics,Women's events,4 × 400 metres relay,Bronze,Great Britain,Women's,1,0,0,Country
+Athletics,Women's events,Marathon,Gold,Netherlands,Women's,1,0,0,Country
+Athletics,Women's events,Marathon,Silver,Ethiopia,Women's,1,0,0,Country
+Athletics,Women's events,Marathon,Bronze,Kenya,Women's,1,0,0,Country
+Athletics,Women's events,20 kilometres walk,Gold,China,Women's,1,0,0,Country
+Athletics,Women's events,20 kilometres walk,Silver,Spain,Women's,1,0,0,Country
+Athletics,Women's events,20 kilometres walk,Bronze,Australia,Women's,1,0,0,Country
+Athletics,Women's events,High jump,Gold,Ukraine,Women's,1,0,0,Country
+Athletics,Women's events,High jump,Silver,Australia,Women's,1,0,0,Country
+Athletics,Women's events,High jump,Bronze,Australia,Women's,1,0,0,Country
+Athletics,Women's events,Pole vault,Gold,Australia,Women's,1,0,0,Country
+Athletics,Women's events,Pole vault,Silver,United States,Women's,1,0,0,Country
+Athletics,Women's events,Pole vault,Bronze,Canada,Women's,1,0,0,Country
+Athletics,Women's events,Long jump,Gold,United States,Women's,1,0,0,Country
+Athletics,Women's events,Long jump,Silver,Germany,Women's,1,0,0,Country
+Athletics,Women's events,Long jump,Bronze,United States,Women's,1,0,0,Country
+Athletics,Women's events,Triple jump,Gold,Dominica,Women's,1,0,0,Country
+Athletics,Women's events,Triple jump,Silver,Jamaica,Women's,1,0,0,Country
+Athletics,Women's events,Triple jump,Bronze,United States,Women's,1,0,0,Country
+Athletics,Women's events,Shot put,Gold,Germany,Women's,1,0,0,Country
+Athletics,Women's events,Shot put,Silver,New Zealand,Women's,1,0,0,Country
+Athletics,Women's events,Shot put,Bronze,China,Women's,1,0,0,Country
+Athletics,Women's events,Discus throw,Gold,United States,Women's,1,0,0,Country
+Athletics,Women's events,Discus throw,Silver,China,Women's,1,0,0,Country
+Athletics,Women's events,Discus throw,Bronze,Croatia,Women's,1,0,0,Country
+Athletics,Women's events,Hammer throw,Gold,Canada,Women's,1,0,0,Country
+Athletics,Women's events,Hammer throw,Silver,United States,Women's,1,0,0,Country
+Athletics,Women's events,Hammer throw,Bronze,China,Women's,1,0,0,Country
+Athletics,Women's events,Javelin throw,Gold,Japan,Women's,1,0,0,Country
+Athletics,Women's events,Javelin throw,Silver,South Africa,Women's,1,0,0,Country
+Athletics,Women's events,Javelin throw,Bronze,Czech Republic,Women's,1,0,0,Country
+Athletics,Women's events,Heptathlon,Gold,Belgium,Women's,1,0,0,Country
+Athletics,Women's events,Heptathlon,Silver,Great Britain,Women's,1,0,0,Country
+Athletics,Women's events,Heptathlon,Bronze,Belgium,Women's,1,0,0,Country
+Athletics,Mixed events,4 × 400 metres relay,Gold,Netherlands,Mixed,0,0,1,Country
+Athletics,Mixed events,4 × 400 metres relay,Silver,United States,Mixed,0,0,1,Country
+Athletics,Mixed events,4 × 400 metres relay,Bronze,Great Britain,Mixed,0,0,1,Country
+Athletics,Mixed events,Marathon walk relay,Gold,Spain,Mixed,0,0,1,Country
+Athletics,Mixed events,Marathon walk relay,Silver,Ecuador,Mixed,0,0,1,Country
+Athletics,Mixed events,Marathon walk relay,Bronze,Australia,Mixed,0,0,1,Country
+Swimming,Medalists,50 m freestyle,Gold,Australia,Men's,0,1,0,Country
+Swimming,Medalists,50 m freestyle,Silver,Great Britain,Men's,0,1,0,Country
+Swimming,Medalists,50 m freestyle,Bronze,France,Men's,0,1,0,Country
+Swimming,Medalists,100 m freestyle,Gold,China,Men's,0,1,0,Country
+Swimming,Medalists,100 m freestyle,Silver,Australia,Men's,0,1,0,Country
+Swimming,Medalists,100 m freestyle,Bronze,Romania,Men's,0,1,0,Country
+Swimming,Medalists,200 m freestyle,Gold,Romania,Men's,0,1,0,Country
+Swimming,Medalists,200 m freestyle,Silver,Great Britain,Men's,0,1,0,Country
+Swimming,Medalists,200 m freestyle,Bronze,United States,Men's,0,1,0,Country
+Swimming,Medalists,400 m freestyle,Gold,Germany,Men's,0,1,0,Country
+Swimming,Medalists,400 m freestyle,Silver,Australia,Men's,0,1,0,Country
+Swimming,Medalists,400 m freestyle,Bronze,South Korea,Men's,0,1,0,Country
+Swimming,Medalists,800 m freestyle,Gold,Ireland,Men's,0,1,0,Country
+Swimming,Medalists,800 m freestyle,Silver,United States,Men's,0,1,0,Country
+Swimming,Medalists,800 m freestyle,Bronze,Italy,Men's,0,1,0,Country
+Swimming,Medalists,1500 m freestyle,Gold,United States,Men's,0,1,0,Country
+Swimming,Medalists,1500 m freestyle,Silver,Italy,Men's,0,1,0,Country
+Swimming,Medalists,1500 m freestyle,Bronze,Ireland,Men's,0,1,0,Country
+Swimming,Medalists,100 m backstroke,Gold,Italy,Men's,0,1,0,Country
+Swimming,Medalists,100 m backstroke,Silver,China,Men's,0,1,0,Country
+Swimming,Medalists,100 m backstroke,Bronze,United States,Men's,0,1,0,Country
+Swimming,Medalists,200 m backstroke,Gold,Hungary,Men's,0,1,0,Country
+Swimming,Medalists,200 m backstroke,Silver,Greece,Men's,0,1,0,Country
+Swimming,Medalists,200 m backstroke,Bronze,Switzerland,Men's,0,1,0,Country
+Swimming,Medalists,100 m breaststroke,Gold,Italy,Men's,0,1,0,Country
+Swimming,Medalists,100 m breaststroke,Silver,United States,Men's,0,1,0,Country
+Swimming,Medalists,200 m breaststroke,Gold,France,Men's,0,1,0,Country
+Swimming,Medalists,200 m breaststroke,Silver,Australia,Men's,0,1,0,Country
+Swimming,Medalists,200 m breaststroke,Bronze,Netherlands,Men's,0,1,0,Country
+Swimming,Medalists,100 m butterfly,Gold,Hungary,Men's,0,1,0,Country
+Swimming,Medalists,100 m butterfly,Silver,Canada,Men's,0,1,0,Country
+Swimming,Medalists,100 m butterfly,Bronze,Canada,Men's,0,1,0,Country
+Swimming,Medalists,200 m butterfly,Gold,France,Men's,0,1,0,Country
+Swimming,Medalists,200 m butterfly,Silver,Hungary,Men's,0,1,0,Country
+Swimming,Medalists,200 m butterfly,Bronze,Canada,Men's,0,1,0,Country
+Swimming,Medalists,200 m individual medley,Gold,France,Men's,0,1,0,Country
+Swimming,Medalists,200 m individual medley,Silver,Great Britain,Men's,0,1,0,Country
+Swimming,Medalists,200 m individual medley,Bronze,China,Men's,0,1,0,Country
+Swimming,Medalists,400 m individual medley,Gold,France,Men's,0,1,0,Country
+Swimming,Medalists,400 m individual medley,Silver,Japan,Men's,0,1,0,Country
+Swimming,Medalists,400 m individual medley,Bronze,United States,Men's,0,1,0,Country
+Swimming,Medalists,4 × 100 m freestyle relay,Gold,United States,Men's,0,1,0,Country
+Swimming,Medalists,4 × 100 m freestyle relay,Silver,Australia,Men's,0,1,0,Country
+Swimming,Medalists,4 × 100 m freestyle relay,Bronze,Italy,Men's,0,1,0,Country
+Swimming,Medalists,4 × 200 m freestyle relay,Gold,Great Britain,Men's,0,1,0,Country
+Swimming,Medalists,4 × 200 m freestyle relay,Silver,United States,Men's,0,1,0,Country
+Swimming,Medalists,4 × 200 m freestyle relay,Bronze,Australia,Men's,0,1,0,Country
+Swimming,Medalists,4 × 100 m medley relay,Gold,China,Men's,0,1,0,Country
+Swimming,Medalists,4 × 100 m medley relay,Silver,United States,Men's,0,1,0,Country
+Swimming,Medalists,4 × 100 m medley relay,Bronze,France,Men's,0,1,0,Country
+Swimming,Medalists,50 m freestyle,Gold,Sweden,Women's,1,0,0,Country
+Swimming,Medalists,50 m freestyle,Silver,Australia,Women's,1,0,0,Country
+Swimming,Medalists,50 m freestyle,Bronze,China,Women's,1,0,0,Country
+Swimming,Medalists,100 m freestyle,Gold,Sweden,Women's,1,0,0,Country
+Swimming,Medalists,100 m freestyle,Silver,United States,Women's,1,0,0,Country
+Swimming,Medalists,100 m freestyle,Bronze,Hong Kong,Women's,1,0,0,Country
+Swimming,Medalists,200 m freestyle,Gold,Australia,Women's,1,0,0,Country
+Swimming,Medalists,200 m freestyle,Silver,Australia,Women's,1,0,0,Country
+Swimming,Medalists,200 m freestyle,Bronze,Hong Kong,Women's,1,0,0,Country
+Swimming,Medalists,400 m freestyle,Gold,Australia,Women's,1,0,0,Country
+Swimming,Medalists,400 m freestyle,Silver,Canada,Women's,1,0,0,Country
+Swimming,Medalists,400 m freestyle,Bronze,United States,Women's,1,0,0,Country
+Swimming,Medalists,800 m freestyle,Gold,United States,Women's,1,0,0,Country
+Swimming,Medalists,800 m freestyle,Silver,Australia,Women's,1,0,0,Country
+Swimming,Medalists,800 m freestyle,Bronze,United States,Women's,1,0,0,Country
+Swimming,Medalists,1500 m freestyle,Gold,United States,Women's,1,0,0,Country
+Swimming,Medalists,1500 m freestyle,Silver,France,Women's,1,0,0,Country
+Swimming,Medalists,1500 m freestyle,Bronze,Germany,Women's,1,0,0,Country
+Swimming,Medalists,100 m backstroke,Gold,Australia,Women's,1,0,0,Country
+Swimming,Medalists,100 m backstroke,Silver,United States,Women's,1,0,0,Country
+Swimming,Medalists,100 m backstroke,Bronze,United States,Women's,1,0,0,Country
+Swimming,Medalists,200 m backstroke,Gold,Australia,Women's,1,0,0,Country
+Swimming,Medalists,200 m backstroke,Silver,United States,Women's,1,0,0,Country
+Swimming,Medalists,200 m backstroke,Bronze,Canada,Women's,1,0,0,Country
+Swimming,Medalists,100 m breaststroke,Gold,South Africa,Women's,1,0,0,Country
+Swimming,Medalists,100 m breaststroke,Silver,China,Women's,1,0,0,Country
+Swimming,Medalists,100 m breaststroke,Bronze,Ireland,Women's,1,0,0,Country
+Swimming,Medalists,200 m breaststroke,Gold,United States,Women's,1,0,0,Country
+Swimming,Medalists,200 m breaststroke,Silver,South Africa,Women's,1,0,0,Country
+Swimming,Medalists,200 m breaststroke,Bronze,Netherlands,Women's,1,0,0,Country
+Swimming,Medalists,100 m butterfly,Gold,United States,Women's,1,0,0,Country
+Swimming,Medalists,100 m butterfly,Silver,United States,Women's,1,0,0,Country
+Swimming,Medalists,100 m butterfly,Bronze,China,Women's,1,0,0,Country
+Swimming,Medalists,200 m butterfly,Gold,Canada,Women's,1,0,0,Country
+Swimming,Medalists,200 m butterfly,Silver,United States,Women's,1,0,0,Country
+Swimming,Medalists,200 m butterfly,Bronze,China,Women's,1,0,0,Country
+Swimming,Medalists,200 m individual medley,Gold,Canada,Women's,1,0,0,Country
+Swimming,Medalists,200 m individual medley,Silver,United States,Women's,1,0,0,Country
+Swimming,Medalists,200 m individual medley,Bronze,Australia,Women's,1,0,0,Country
+Swimming,Medalists,400 m individual medley,Gold,Canada,Women's,1,0,0,Country
+Swimming,Medalists,400 m individual medley,Silver,United States,Women's,1,0,0,Country
+Swimming,Medalists,400 m individual medley,Bronze,United States,Women's,1,0,0,Country
+Swimming,Medalists,4 × 100 m freestyle relay,Gold,Australia,Women's,1,0,0,Country
+Swimming,Medalists,4 × 100 m freestyle relay,Silver,United States,Women's,1,0,0,Country
+Swimming,Medalists,4 × 100 m freestyle relay,Bronze,China,Women's,1,0,0,Country
+Swimming,Medalists,4 × 200 m freestyle relay,Gold,Australia,Women's,1,0,0,Country
+Swimming,Medalists,4 × 200 m freestyle relay,Silver,United States,Women's,1,0,0,Country
+Swimming,Medalists,4 × 200 m freestyle relay,Bronze,China,Women's,1,0,0,Country
+Swimming,Medalists,4 × 100 m medley relay,Gold,United States,Women's,1,0,0,Country
+Swimming,Medalists,4 × 100 m medley relay,Silver,Australia,Women's,1,0,0,Country
+Swimming,Medalists,4 × 100 m medley relay,Bronze,China,Women's,1,0,0,Country
+Swimming,Medalists,4 × 100 m medley relay,Gold,United States,Mixed,0,0,1,Country
+Swimming,Medalists,4 × 100 m medley relay,Silver,China,Mixed,0,0,1,Country
+Swimming,Medalists,4 × 100 m medley relay,Bronze,Australia,Mixed,0,0,1,Country
+Swimming,Medalists,Men's 10km open water,Gold,Hungary,Men's,0,1,0,Country
+Swimming,Medalists,Men's 10km open water,Silver,Germany,Men's,0,1,0,Country
+Swimming,Medalists,Men's 10km open water,Bronze,Hungary,Men's,0,1,0,Country
+Swimming,Medalists,Women's 10km open water,Gold,Netherlands,Women's,1,0,0,Country
+Swimming,Medalists,Women's 10km open water,Silver,Australia,Women's,1,0,0,Country
+Swimming,Medalists,Women's 10km open water,Bronze,Italy,Women's,1,0,0,Country
