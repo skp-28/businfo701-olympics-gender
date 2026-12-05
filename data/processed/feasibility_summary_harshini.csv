@@ -1,0 +1,7 @@
+check,result
+Countries with overall SIGI score,120
+Rio 2016 medal-winning countries (excl. IOA/ROT),85
+...of which have overall SIGI,64
+...of which have overall SIGI AND 5+ medals (Q2 base),38
+USA / CHN / GBR / RUS have SIGI,USA:yes / CHN:NO / GBR:yes / RUS:yes
+"NZ SIGI check (17, 22, 17, 4, 22)",passed

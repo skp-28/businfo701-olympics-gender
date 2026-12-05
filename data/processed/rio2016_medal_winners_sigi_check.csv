@@ -1,0 +1,86 @@
+noc,total_medals,women_event_medals,men_event_medals,mixed_event_medals,country_name,iso3,oecd_code,sigi_overall,sigi_family,sigi_physical_integrity,sigi_resources,sigi_civil_liberties,has_sigi_overall
+USA,121,61,55,5,United States,USA,USA,17.9,26.6,10.5,10.6,22.9,True
+CHN,70,41,28,1,China,CHN,CHN,,18.4,,,,False
+GBR,67,24,40,3,United Kingdom,GBR,GBR,17.5,27.6,24.5,9.5,6.7,True
+RUS,56,29,27,0,Russia,RUS,RUS,22.3,22.6,19.1,15.1,31.5,True
+FRA,42,11,28,3,France,FRA,FRA,11.1,27.6,6.0,3.6,5.3,True
+GER,42,15,21,6,Germany,DEU,DEU,15.0,18.1,14.5,13.1,14.3,True
+JPN,41,18,23,0,Japan,JPN,JPN,24.0,20.2,21.3,29.6,24.8,True
+AUS,29,12,15,2,Australia,AUS,AUS,16.1,21.8,12.9,4.9,23.6,True
+ITA,28,10,18,0,Italy,ITA,ITA,13.5,21.8,14.7,8.0,8.9,True
+CAN,22,16,5,1,Canada,CAN,CAN,18.3,26.5,4.2,17.4,23.5,True
+KOR,21,9,12,0,South Korea,KOR,KOR,23.4,21.8,17.5,33.0,20.4,True
+BRA,19,5,14,0,Brazil,BRA,BRA,21.2,28.0,14.8,17.5,23.9,True
+NED,19,12,7,0,Netherlands,NLD,NLD,16.1,23.8,13.5,5.0,21.1,True
+NZL,18,11,7,0,New Zealand,NZL,NZL,16.7,21.9,17.5,4.3,22.0,True
+KAZ,18,8,10,0,Kazakhstan,KAZ,KAZ,22.5,22.4,14.4,30.6,21.8,True
+AZE,18,4,14,0,Azerbaijan,AZE,AZE,28.7,28.2,42.8,20.9,21.4,True
+ESP,17,9,8,0,Spain,ESP,ESP,14.3,27.7,11.7,10.5,5.8,True
+DEN,15,8,7,0,Denmark,DNK,DNK,10.4,15.0,10.2,4.8,11.0,True
+HUN,15,10,5,0,Hungary,HUN,HUN,25.7,34.1,17.1,23.4,27.6,True
+KEN,13,7,6,0,Kenya,KEN,KEN,35.5,50.5,28.9,42.2,17.2,True
+UZB,13,0,13,0,Uzbekistan,UZB,UZB,,42.2,,,23.5,False
+POL,11,8,3,0,Poland,POL,POL,17.4,21.9,19.7,15.3,12.5,True
+UKR,11,3,8,0,Ukraine,UKR,UKR,21.0,22.5,13.5,18.5,28.7,True
+SWE,11,8,2,1,Sweden,SWE,SWE,10.5,15.1,8.1,2.1,16.2,True
+JAM,11,6,5,0,Jamaica,JAM,JAM,24.7,32.0,24.5,18.7,22.9,True
+CUB,11,2,9,0,Cuba,CUB,CUB,,28.9,,,,False
+CZE,10,3,6,1,Czechia,CZE,CZE,19.8,27.3,12.8,11.9,26.3,True
+CRO,10,3,7,0,Croatia,HRV,HRV,19.3,22.0,7.0,29.1,17.9,True
+RSA,10,2,8,0,South Africa,ZAF,ZAF,22.4,33.2,15.1,19.6,21.0,True
+BLR,9,4,5,0,Belarus,BLR,BLR,20.6,31.6,14.7,14.7,20.5,True
+ETH,8,5,3,0,Ethiopia,ETH,ETH,29.6,34.8,30.8,34.0,17.9,True
+COL,8,4,4,0,Colombia,COL,COL,15.0,9.6,14.9,14.5,20.6,True
+SRB,8,4,4,0,Serbia,SRB,SRB,19.8,32.9,6.7,19.8,18.0,True
+TUR,8,1,7,0,Türkiye,TUR,TUR,25.1,33.2,7.8,36.6,20.0,True
+IRI,8,1,7,0,Iran,IRN,IRN,58.3,89.9,29.1,22.5,75.1,True
+SUI,7,4,3,0,Switzerland,CHE,CHE,8.1,0.1,13.3,11.9,6.5,True
+GEO,7,0,7,0,Georgia,GEO,GEO,24.8,34.0,18.3,27.3,18.7,True
+PRK,7,4,3,0,North Korea,PRK,,,,,,,False
+BEL,6,2,4,0,Belgium,BEL,BEL,11.2,22.0,8.4,3.3,10.3,True
+GRE,6,3,3,0,Greece,GRC,GRC,27.1,45.1,9.3,33.3,16.6,True
+THA,6,4,2,0,Thailand,THA,THA,35.5,33.4,22.7,25.2,56.8,True
+MAS,5,1,3,1,Malaysia,MYS,MYS,,80.8,,,,False
+MEX,5,2,3,0,Mexico,MEX,MEX,29.0,60.4,15.6,17.5,14.6,True
+SVK,4,0,4,0,Slovakia,SVK,SVK,16.5,26.5,5.9,7.5,24.4,True
+ARG,4,1,2,1,Argentina,ARG,ARG,,23.1,,23.0,7.1,False
+ARM,4,0,4,0,Armenia,ARM,ARM,27.8,33.0,34.5,23.4,19.4,True
+SLO,4,2,2,0,Slovenia,SVN,SVN,12.9,21.8,7.1,9.0,13.2,True
+ROU,4,2,2,0,Romania,ROU,ROU,16.6,28.0,7.7,7.1,22.1,True
+NOR,4,1,3,0,Norway,NOR,NOR,14.5,27.3,7.0,2.2,19.5,True
+LTU,4,1,3,0,Lithuania,LTU,LTU,15.6,27.3,9.3,4.6,19.7,True
+TUN,3,2,1,0,Tunisia,TUN,TUN,47.6,79.9,9.4,35.0,52.8,True
+BUL,3,3,0,0,Bulgaria,BGR,BGR,23.4,27.5,15.6,29.7,20.1,True
+INA,3,1,1,1,Indonesia,IDN,IDN,41.6,63.1,21.9,36.5,40.4,True
+EGY,3,2,1,0,Egypt,EGY,EGY,,78.6,,64.6,,False
+VEN,3,2,1,0,Venezuela,VEN,VEN,,43.5,,12.7,14.6,False
+TPE,3,3,0,0,Chinese Taipei,TWN,TWN,,37.2,,,15.9,False
+IRL,2,1,1,0,Ireland,IRL,IRL,17.1,21.8,18.5,15.9,11.8,True
+ALG,2,0,2,0,Algeria,DZA,DZA,,79.9,,41.2,61.3,False
+BAH,2,1,1,0,Bahamas,BHS,BHS,,22.0,,,,False
+BRN,2,2,0,0,Bahrain,BHR,BHR,,92.1,,,,False
+CIV,2,1,1,0,Côte d’Ivoire,CIV,CIV,42.8,29.7,35.6,76.1,20.4,True
+ISR,2,1,1,0,Israel,ISR,ISR,,46.8,,28.3,38.4,False
+VIE,2,0,2,0,Vietnam,VNM,VNM,25.3,23.3,30.8,32.3,13.8,True
+IND,2,2,0,0,India,IND,IND,34.0,46.9,29.3,36.9,21.2,True
+MGL,2,1,1,0,Mongolia,MNG,MNG,20.0,27.8,8.1,20.1,22.9,True
+BDI,1,1,0,0,Burundi,BDI,BDI,,,31.9,,,False
+AUT,1,0,0,1,Austria,AUT,AUT,11.7,22.1,7.7,4.0,12.1,True
+DOM,1,0,1,0,Dominican Republic,DOM,DOM,18.2,30.3,18.1,11.9,11.2,True
+GRN,1,0,1,0,Grenada,GRD,GRD,,53.7,,,,False
+MAR,1,0,1,0,Morocco,MAR,MAR,50.8,73.4,25.7,37.8,59.3,True
+KOS,1,1,0,0,Kosovo,XKX,XKO,,27.8,,17.7,15.0,False
+JOR,1,0,1,0,Jordan,JOR,JOR,57.3,86.9,25.2,43.4,63.1,True
+EST,1,0,1,0,Estonia,EST,EST,14.1,21.8,7.3,4.6,21.5,True
+FIN,1,1,0,0,Finland,FIN,FIN,15.3,21.8,16.4,3.8,18.3,True
+FIJ,1,0,1,0,Fiji,FJI,FJI,,24.7,,,,False
+PHI,1,1,0,0,Philippines,PHL,PHL,52.8,67.2,25.7,67.2,45.1,True
+NGR,1,0,1,0,Nigeria,NGA,NGA,46.0,54.8,32.0,41.4,53.9,True
+SGP,1,0,1,0,Singapore,SGP,SGP,27.0,27.4,14.8,11.9,49.2,True
+QAT,1,0,1,0,Qatar,QAT,QAT,,92.0,,,,False
+PUR,1,1,0,0,Puerto Rico,PRI,,,,,,,False
+POR,1,1,0,0,Portugal,PRT,PRT,11.2,21.8,7.4,3.2,11.4,True
+NIG,1,0,1,0,Niger,NER,NER,,84.4,,,25.6,False
+TJK,1,0,1,0,Tajikistan,TJK,TJK,32.4,47.8,20.2,34.1,25.1,True
+TTO,1,0,1,0,Trinidad & Tobago,TTO,TTO,23.5,18.3,26.6,20.4,28.5,True
+UAE,1,0,1,0,United Arab Emirates,ARE,ARE,,86.7,,28.5,,False
